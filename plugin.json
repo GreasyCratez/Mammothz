@@ -1,0 +1,18 @@
+{
+  "name": "Mammothz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "Mmth",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/mammothz-arm32.so",
+  "file64": "VST/mammothz-arm64.so",
+  "description": "Six voice polysynth with three oscillators per voice: combinable waves, oscillator sync, a mixer that overdrives, a four pole ladder filter, two envelopes, per voice modulation, mono stacks of up to eighteen oscillators, chord memory and arpeggiator. 64 programs.",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf/cratez",
+  "license": "MIT"
+}
